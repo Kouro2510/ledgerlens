@@ -1,0 +1,19 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+Ký hiệu: 1C26TBM          Số: 0003391
+Ngày 02 tháng 12 năm 2026 (02/12/2026)
+
+Đơn vị bán hàng: CÔNG TY TNHH VẬN TẢI BÌNH MINH XANH
+MST: 3107778888
+Địa chỉ: Lô B2, Đường số 4, Phường Thuận An, TP. Hồ Chí Minh
+
+Đơn vị mua hàng: CÔNG TY CỔ PHẦN TƯ VẤN PHƯƠNG NAM
+MST: 0109988772
+Hình thức thanh toán: TM/CK
+
+STT | Tên hàng hóa, dịch vụ                    | ĐVT    | SL | Đơn giá    | Thành tiền  | Thuế suất
+1   | Cước vận chuyển TP.HCM - Bình Dương      | Chuyến | 4  | 2.800.000  | 11.200.000  | 8%
+2   | Phí bốc xếp hàng hóa                     | Chuyến | 4  | 350.000    | 1.400.000   | 8%
+
+Cộng tiền hàng:               12.600.000
+Tiền thuế GTGT (8%):           1.008.000
+Tổng cộng thanh toán:         13.680.000

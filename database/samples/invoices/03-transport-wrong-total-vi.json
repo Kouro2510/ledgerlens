@@ -1,0 +1,13 @@
+{
+    "seller_name": "CÔNG TY TNHH VẬN TẢI BÌNH MINH XANH",
+    "seller_tax_code": "3107778888",
+    "buyer_name": "CÔNG TY CỔ PHẦN TƯ VẤN PHƯƠNG NAM",
+    "buyer_tax_code": "0109988772",
+    "invoice_number": "0003391",
+    "invoice_date": "2026-12-02",
+    "currency": "VND",
+    "subtotal": 12600000,
+    "vat_amount": 1008000,
+    "total": 13680000,
+    "line_count": 2
+}

@@ -1,0 +1,13 @@
+{
+    "seller_name": "NORTHWIND SOFTWARE SERVICES CO., LTD",
+    "seller_tax_code": "0112233443",
+    "buyer_name": "PHUONG NAM CONSULTING JOINT STOCK COMPANY",
+    "buyer_tax_code": "0109988772",
+    "invoice_number": "INV-2026-0456",
+    "invoice_date": "2026-11-28",
+    "currency": "USD",
+    "subtotal": 4200,
+    "vat_amount": 420,
+    "total": 4620,
+    "line_count": 2
+}

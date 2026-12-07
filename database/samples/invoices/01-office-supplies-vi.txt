@@ -1,0 +1,24 @@
+HÓA ĐƠN GIÁ TRỊ GIA TĂNG
+(Bản thể hiện của hóa đơn điện tử)
+Mẫu số: 1        Ký hiệu: C26TSM        Số: 0000127
+Ngày 15 tháng 11 năm 2026 (15/11/2026)
+
+Đơn vị bán hàng: CÔNG TY TNHH THIẾT BỊ VĂN PHÒNG SAO MAI
+Mã số thuế: 0312456782
+Địa chỉ: 25 Nguyễn Văn Trỗi, Phường Phú Nhuận, TP. Hồ Chí Minh
+
+Họ tên người mua hàng: Trần Thị Hoa
+Tên đơn vị: CÔNG TY CỔ PHẦN TƯ VẤN PHƯƠNG NAM
+Mã số thuế: 0109988772
+Địa chỉ: 12 Lý Thường Kiệt, Phường Hoàn Kiếm, Hà Nội
+Hình thức thanh toán: Chuyển khoản
+
+STT | Tên hàng hóa, dịch vụ        | ĐVT  | Số lượng | Đơn giá    | Thành tiền | Thuế suất
+1   | Giấy A4 Double A 80gsm       | Ram  | 20       | 85.000     | 1.700.000  | 10%
+2   | Mực in HP 107A               | Hộp  | 3        | 1.250.000  | 3.750.000  | 10%
+3   | Bìa hồ sơ nhựa               | Cái  | 50       | 12.000     | 600.000    | 10%
+
+Cộng tiền hàng:                 6.050.000
+Tiền thuế GTGT:                   605.000
+Tổng cộng tiền thanh toán:      6.655.000
+Số tiền viết bằng chữ: Sáu triệu sáu trăm năm mươi lăm nghìn đồng.

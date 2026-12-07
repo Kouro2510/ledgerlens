@@ -1,0 +1,21 @@
+VAT INVOICE
+Serial: 1C26TNW          No.: INV-2026-0456
+Date: 2026-11-28
+
+Seller: NORTHWIND SOFTWARE SERVICES CO., LTD
+Tax code: 0112233443
+Address: 88 Tran Hung Dao Street, Hoan Kiem, Hanoi
+
+Buyer: PHUONG NAM CONSULTING JOINT STOCK COMPANY
+Tax code: 0109988772
+Address: 12 Ly Thuong Kiet Street, Hoan Kiem, Hanoi
+Payment method: Bank transfer          Currency: USD
+
+No | Description                         | Unit  | Qty | Unit price | Amount    | VAT rate
+1  | Annual support subscription         | Year  | 1   | 2,400.00   | 2,400.00  | 10%
+2  | Managed hosting (monthly)           | Month | 12  | 150.00     | 1,800.00  | 10%
+
+Subtotal:        4,200.00
+VAT amount:        420.00
+Total payment:   4,620.00
+In words: Four thousand six hundred and twenty US dollars.

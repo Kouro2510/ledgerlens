@@ -1,0 +1,13 @@
+{
+    "seller_name": "CÔNG TY TNHH THIẾT BỊ VĂN PHÒNG SAO MAI",
+    "seller_tax_code": "0312456782",
+    "buyer_name": "CÔNG TY CỔ PHẦN TƯ VẤN PHƯƠNG NAM",
+    "buyer_tax_code": "0109988772",
+    "invoice_number": "0000127",
+    "invoice_date": "2026-11-15",
+    "currency": "VND",
+    "subtotal": 6050000,
+    "vat_amount": 605000,
+    "total": 6655000,
+    "line_count": 3
+}
